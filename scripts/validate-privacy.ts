@@ -33,6 +33,8 @@ const ALLOWED: Record<string, string> = {
   'src/components/site/search-box.tsx': "GET /search-index.json (static file; the query is never sent)",
   'src/components/site/search-engine.ts': "GET /search-index.json (static file; the query is never sent)",
   'src/app/sw.js/route.ts': 'service worker re-fetches same-origin pages and assets; never reads IndexedDB',
+  'src/components/pwa/offline-retry.tsx':
+    'HEAD request to the same-origin page the reader asked for (a path on this site), to reopen it once back online; sends nothing else',
   'src/components/site/email-capture.tsx':
     'POST /api/subscribe: the email address the visitor typed, the form type, the consent value, the contact message (contact form only), the empty honeypot field and the time since the form appeared; nothing else',
   'src/app/api/subscribe/route.ts':

@@ -56,7 +56,7 @@ function makeSw(network: (req: Request | string) => Promise<Response>) {
     skipWaiting: async () => {},
     clients: { claim: async () => {} },
   };
-  vm.runInNewContext(SW, { self, caches, fetch: network, Response, Request, Headers, URL, Promise, console });
+  vm.runInNewContext(SW, { self, caches, fetch: network, Response, Request, Headers, URL, Promise, console, setTimeout });
 
   const run = async (type: string, extra: Record<string, unknown> = {}) => {
     let pending: Promise<unknown> = Promise.resolve();
@@ -132,8 +132,31 @@ describe('service worker', () => {
     online = false;
     const res = await sw.navigate('/never-visited/');
     expect(res.status).toBe(302);
-    expect(new URL(res.headers.get('location') ?? '').pathname).toBe('/offline/');
+    const location = new URL(res.headers.get('location') ?? '');
+    expect(location.pathname).toBe('/offline/');
+    expect(location.searchParams.get('from')).toBe('/never-visited/');
     expect(await (await sw.navigate('/offline/')).text()).toContain('precached /offline/');
+  });
+
+  it('retries a request that fails once instead of showing the offline page', async () => {
+    let failures = 1;
+    const flaky = async (req: Request | string) => {
+      if (failures-- > 0) throw new TypeError('blip');
+      return net(req);
+    };
+    const sw = makeSw(flaky);
+    const res = await sw.navigate('/symptoms/hot-flashes/');
+    expect(res.status).toBe(200);
+    expect(await res.text()).toContain('fresh');
+  });
+
+  it('leaves Next.js page-data requests (RSC) to the browser', async () => {
+    const sw = makeSw(net);
+    await sw.run('install');
+    const byParam = await sw.run('fetch', { request: new Request('https://site.test/treatments/?_rsc=abc') });
+    const byHeader = await sw.run('fetch', { request: new Request('https://site.test/treatments/', { headers: { RSC: '1' } }) });
+    expect(byParam).toBeUndefined();
+    expect(byHeader).toBeUndefined();
   });
 
   it('offline, opens a tracker screen precached at install', async () => {

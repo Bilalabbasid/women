@@ -2,13 +2,17 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { APP_ROUTES } from '@/lib/routes';
 import { isToolLive } from '@/lib/tools/logic';
+import { OfflineRetry } from '@/components/pwa/offline-retry';
 
 export const metadata: Metadata = {
   title: 'You’re offline',
   robots: { index: false, follow: false },
 };
 
-/** Fallback the service worker shows when a page isn't saved on this device. Plain HTML, no JavaScript needed. */
+/**
+ * Fallback the service worker shows when a page isn't saved on this device. Works as plain
+ * HTML; with JavaScript it also offers the page asked for again and reopens it once online.
+ */
 export default function OfflinePage() {
   const tracker = isToolLive('symptom-tracker');
   return (
@@ -25,6 +29,8 @@ export default function OfflinePage() {
           This page isn&apos;t saved on this device yet. Pages you&apos;ve opened before may still be available.
         </p>
       </div>
+
+      <OfflineRetry />
 
       <ul className="row-list" role="list">
         <li>

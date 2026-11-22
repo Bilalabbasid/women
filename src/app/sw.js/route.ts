@@ -100,20 +100,39 @@ async function markSaved(cached) {
 /**
  * A page that isn't saved. Redirect to the offline page rather than serving its HTML
  * under this address: the page's scripts would hydrate against the wrong route.
+ * The page asked for goes along as ?from=, so the offline page can offer it again and
+ * reopen it by itself as soon as the connection is back.
  */
 async function offlineFallback(request) {
-  if (new URL(request.url).pathname === OFFLINE_URL) {
+  const url = new URL(request.url);
+  if (url.pathname === OFFLINE_URL) {
     const offline = await caches.match(OFFLINE_URL, { cacheName: STATIC_CACHE });
     return offline || Response.error();
   }
-  return Response.redirect(new URL(OFFLINE_URL, self.location.origin).href, 302);
+  const target = new URL(OFFLINE_URL, self.location.origin);
+  target.searchParams.set('from', url.pathname + url.search);
+  return Response.redirect(target.href, 302);
+}
+
+/**
+ * One failed request is not proof of being offline: a laptop waking from sleep, a
+ * Wi-Fi handover or security software can drop a single request. Try once more
+ * after a short pause before falling back to a saved copy or the offline page.
+ */
+async function fetchWithRetry(request) {
+  try {
+    return await fetch(request);
+  } catch (err) {
+    await new Promise((resolve) => setTimeout(resolve, 800));
+    return fetch(request.url, { credentials: 'same-origin' });
+  }
 }
 
 /** Tracker screens: network-first, falling back to the precached app shell (no "may be out of date" marker: the data is local). */
 async function networkFirstApp(request) {
   const url = new URL(request.url);
   try {
-    const res = await fetch(request);
+    const res = await fetchWithRetry(request);
     if (cacheable(res)) {
       const copy = res.clone();
       caches.open(APP_CACHE).then((c) => c.put(url.pathname, copy));
@@ -128,7 +147,7 @@ async function networkFirstApp(request) {
 
 async function networkFirstPage(request) {
   try {
-    const res = await fetch(request);
+    const res = await fetchWithRetry(request);
     if (cacheable(res)) storePage(request, res).catch(() => {});
     return res;
   } catch (err) {
@@ -170,6 +189,10 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   // Never touched: form submissions and other API calls, the worker itself, social images.
   if (/^\\/(api|og|pin)\\//.test(url.pathname) || url.pathname === '/sw.js') return;
+  // Never touched: Next.js page data fetched when a link is clicked or prefetched
+  // (?_rsc= or the RSC header). Answering these from a cache could serve another
+  // page's data, and failing them breaks the click; the router handles its own errors.
+  if (url.searchParams.has('_rsc') || request.headers.get('RSC') === '1') return;
 
   if (request.mode === 'navigate' && url.pathname.startsWith('/app/')) {
     event.respondWith(networkFirstApp(request));

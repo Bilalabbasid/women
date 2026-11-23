@@ -94,6 +94,9 @@ export default function CheckinPage() {
 
   const [savedSuccess, setSavedSuccess] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
+  // The day whose saved entry (or blank form) is on screen. Saving waits for it, so a quick tap
+  // can never write the blank form over an entry that is still loading.
+  const [loadedDate, setLoadedDate] = useState<string | null>(null);
 
   // Load existing check-in if editing
   useEffect(() => {
@@ -108,6 +111,7 @@ export default function CheckinPage() {
       if (!alive) return;
       setSavedSuccess(false);
       setSaveError(null);
+      setLoadedDate(selectedDate);
       if (!existing) {
         // A day with no entry starts blank. Never carry the previously viewed day's answers into it.
         setOverallFeeling(3);
@@ -182,7 +186,7 @@ export default function CheckinPage() {
   };
 
   const handleSave = async () => {
-    if (!selectedDate) return;
+    if (!selectedDate || loadedDate !== selectedDate) return;
     setIsSaving(true);
     setSaveError(null);
 
@@ -454,7 +458,7 @@ export default function CheckinPage() {
               Saved on this device.{urgentTriggers.length === 0 ? ' Taking you back to Today…' : ''}
             </p>
           ) : (
-            <button type="button" className="btn btn-primary btn-lg btn-block" onClick={handleSave} disabled={isSaving} aria-busy={isSaving || undefined}>
+            <button type="button" className="btn btn-primary btn-lg btn-block" onClick={handleSave} disabled={isSaving || loadedDate !== selectedDate} aria-busy={isSaving || loadedDate !== selectedDate || undefined}>
               <Icon.Check width={22} height={22} />
               {weekly ? 'Save this week' : isToday ? 'Save today' : 'Save this day'}
             </button>

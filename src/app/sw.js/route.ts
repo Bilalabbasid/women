@@ -162,12 +162,17 @@ async function networkFirstPage(request) {
 async function cacheFirst(request) {
   const cached = await caches.match(request, { cacheName: STATIC_CACHE });
   if (cached) return cached;
-  const res = await fetch(request);
-  if (cacheable(res)) {
-    const copy = res.clone();
-    caches.open(STATIC_CACHE).then((c) => c.put(request, copy));
+  try {
+    const res = await fetch(request);
+    if (cacheable(res)) {
+      const copy = res.clone();
+      caches.open(STATIC_CACHE).then((c) => c.put(request, copy));
+    }
+    return res;
+  } catch (err) {
+    // Not saved and no connection: a plain network error, as without a service worker.
+    return Response.error();
   }
-  return res;
 }
 
 async function staleWhileRevalidate(request) {
@@ -178,7 +183,8 @@ async function staleWhileRevalidate(request) {
       if (cacheable(res)) cache.put(request, res.clone());
       return res;
     })
-    .catch(() => cached);
+    // Never resolve to undefined: respondWith() needs a Response.
+    .catch(() => cached || Response.error());
   return cached || network;
 }
 

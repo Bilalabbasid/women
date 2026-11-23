@@ -150,6 +150,19 @@ describe('service worker', () => {
     expect(await res.text()).toContain('fresh');
   });
 
+  it('offline, a file that was never saved gets a network error, never an empty answer', async () => {
+    const sw = makeSw(net);
+    await sw.run('install');
+    online = false;
+    const icon = await sw.run('fetch', { request: new Request('https://site.test/favicon.svg') });
+    const chunk = await sw.run('fetch', { request: new Request('https://site.test/_next/static/chunks/never.js') });
+    // respondWith() rejects anything that isn't a Response ("Failed to convert value to 'Response'").
+    expect(icon).toBeInstanceOf(Response);
+    expect(icon!.type).toBe('error');
+    expect(chunk).toBeInstanceOf(Response);
+    expect(chunk!.type).toBe('error');
+  });
+
   it('leaves Next.js page-data requests (RSC) to the browser', async () => {
     const sw = makeSw(net);
     await sw.run('install');

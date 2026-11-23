@@ -54,9 +54,10 @@ describe('Check-in page', () => {
       .spyOn(LocalDataService, 'saveCheckin')
       .mockRejectedValueOnce(Object.assign(new Error('x'), { name: 'QuotaExceededError' }));
     render(<CheckinPage />);
-    const save = await screen.findByRole('button', { name: /^Save (today|this day|this week)/ });
+    // Longer waits than the 1 s default: the page loads from IndexedDB first, which is slower on CI runners.
+    const save = await screen.findByRole('button', { name: /^Save (today|this day|this week)/ }, { timeout: 5000 });
     fireEvent.click(save);
-    expect(await screen.findByRole('alert')).toHaveTextContent(/out of storage space/);
+    expect(await screen.findByRole('alert', {}, { timeout: 5000 })).toHaveTextContent(/out of storage space/);
     expect(screen.getByRole('button', { name: /^Save (today|this day|this week)/ })).not.toBeDisabled();
     spy.mockRestore();
   });

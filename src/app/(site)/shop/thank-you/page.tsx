@@ -14,21 +14,15 @@ function ThankYouContent() {
     initialToken ? `/api/shop/download?token=${encodeURIComponent(initialToken)}` : ''
   );
   const [status, setStatus] = useState<'loading' | 'confirmed' | 'pending' | 'error'>(
-    initialToken ? 'confirmed' : 'loading'
+    initialToken ? 'confirmed' : !sessionId && !orderId ? 'error' : 'loading'
   );
   const [confirmedOrderId, setConfirmedOrderId] = useState<string>(orderId);
   const [attempts, setAttempts] = useState(0);
 
   useEffect(() => {
-    if (downloadUrl) {
-      setStatus('confirmed');
-      return;
-    }
-
-    if (!sessionId && !orderId) {
-      setStatus('error');
-      return;
-    }
+    // Status already starts as 'confirmed' (token in the link) or 'error' (no order to look up),
+    // and polling sets it together with the download link, so there is nothing to poll here.
+    if (downloadUrl || (!sessionId && !orderId)) return;
 
     let timer: NodeJS.Timeout;
     async function checkStatus() {

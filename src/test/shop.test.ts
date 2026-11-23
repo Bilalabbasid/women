@@ -1,4 +1,5 @@
 import { describe, it, expect, beforeEach } from 'vitest';
+import { createHmac } from 'node:crypto';
 import { generateDownloadToken, verifyDownloadToken } from '@/lib/shop/tokens';
 import {
   recordOrder,
@@ -143,8 +144,7 @@ describe('Digital Shop & Secure PDF Delivery System', () => {
         nonce: 'mocknonce123',
       };
       const encoded = Buffer.from(JSON.stringify(oldPayload)).toString('base64url');
-      const crypto = require('node:crypto');
-      const sig = crypto.createHmac('sha256', SHOP_CONFIG.shopSecret).update(encoded).digest('base64url');
+      const sig = createHmac('sha256', SHOP_CONFIG.shopSecret).update(encoded).digest('base64url');
       const expiredToken = `${encoded}.${sig}`;
 
       const verification = verifyDownloadToken(expiredToken);
@@ -197,8 +197,7 @@ describe('Digital Shop & Secure PDF Delivery System', () => {
     it('verifies valid HMAC signatures and rejects invalid ones', () => {
       const secret = 'whop_test_secret_key_12345';
       const rawPayload = JSON.stringify({ action: 'payment.succeeded', id: 'pay_123' });
-      const crypto = require('node:crypto');
-      const validSig = crypto.createHmac('sha256', secret).update(rawPayload).digest('hex');
+      const validSig = createHmac('sha256', secret).update(rawPayload).digest('hex');
 
       expect(verifyWhopWebhookSignature(rawPayload, validSig, secret)).toBe(true);
       expect(verifyWhopWebhookSignature(rawPayload, 'invalidsignature123', secret)).toBe(false);

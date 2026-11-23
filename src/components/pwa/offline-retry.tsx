@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useSyncExternalStore } from 'react';
 
 /** Only a path on this site ("/symptoms/"), never "//other.site" or a full URL. */
 function safePath(raw: string | null): string | null {
@@ -8,17 +8,21 @@ function safePath(raw: string | null): string | null {
   return raw;
 }
 
+const noopSubscribe = () => () => {};
+const readFrom = () => safePath(new URLSearchParams(window.location.search).get('from'));
+const noFromOnServer = () => null;
+
 /**
  * The service worker sends readers here with ?from=<the page they asked for>. A dropped
  * request is often only a moment's blip, so this checks quietly and reopens that page as
  * soon as the site answers again, and offers a "Try again" button meanwhile.
  */
 export function OfflineRetry() {
-  const [from, setFrom] = useState<string | null>(null);
+  // The page is static HTML, so ?from= is read in the browser only (null on the server).
+  const from = useSyncExternalStore(noopSubscribe, readFrom, noFromOnServer);
 
   useEffect(() => {
-    const target = safePath(new URLSearchParams(window.location.search).get('from'));
-    setFrom(target);
+    const target = from;
     if (!target) return;
 
     let stopped = false;
@@ -42,7 +46,7 @@ export function OfflineRetry() {
       window.clearInterval(timer);
       window.removeEventListener('online', check);
     };
-  }, []);
+  }, [from]);
 
   if (!from) return null;
   return (

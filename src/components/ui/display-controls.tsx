@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import {
   DEFAULT_DISPLAY,
   DISPLAY_EVENT,
@@ -110,10 +110,12 @@ export function TextSizeControl() {
   );
 }
 
+const noopSubscribe = () => () => {};
+
 export function ThemeToggle({ className }: { className?: string }) {
   const [prefs, update] = useDisplay();
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
+  // False on the server and during hydration, true after: the theme is only known in the browser.
+  const mounted = useSyncExternalStore(noopSubscribe, () => true, () => false);
 
   const isDark = mounted && (prefs.t === 'dark' || document.documentElement.getAttribute('data-theme') === 'dark');
 

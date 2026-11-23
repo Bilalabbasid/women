@@ -20,7 +20,7 @@ const possibleBases = [
   path.join(process.cwd(), '.vercel', 'output', 'static'),
 ];
 
-let base = possibleBases.find((p) => fs.existsSync(p)) ?? possibleBases[0];
+const base = possibleBases.find((p) => fs.existsSync(p)) ?? possibleBases[0];
 
 /** Markers that must never appear in built output. Matched case-insensitively. */
 export const BANNED: Array<{ label: string; re: RegExp }> = [

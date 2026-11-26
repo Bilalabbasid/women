@@ -1,6 +1,6 @@
 ---
 title: "Does Amberen work for menopause symptoms?"
-seo_title: "What is Amberen? Ingredients, trials and side effects"
+seo_title: "Amberen side effects, ingredients and weight loss: does it work?"
 meta_description: "Amberen is a non-hormonal supplement of succinate salts, amino acids, minerals and vitamin E. Its ingredients, what maker-funded trials found and the FTC case."
 cluster: does-it-work
 primary_keyword: does amberen work
@@ -18,7 +18,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-11"
+updated_at: "2026-11-26"
 change_log:
   - { date: "2026-11-11", summary: "Search pass 2: short answer now says what Amberen is; new 'What is Amberen?' section; ingredient list corrected from the trial paper (the second capsule weighs 200 mg in total); sharper title and description", material: true }
   - { date: "2026-11-09", summary: "Search pass: verdict-first short answer; added what's in the studied formula, who paid for the trials, side effects and safety, weight loss, the FTC case, and what online reviews can and can't show", material: true }

@@ -1,7 +1,7 @@
 ---
 title: "Does insurance cover menopause care?"
-seo_title: "Does insurance cover menopause care and HRT?"
-meta_description: "US Marketplace plans must cover visits and prescriptions, but HRT costs depend on your drug list. Medicare, Medicaid, which telehealth clinics take insurance."
+seo_title: "Is HRT covered by insurance? Marketplace, Medicare, Medicaid"
+meta_description: "Often, if it's on your plan's drug list: generic HRT usually costs least. What Marketplace, Medicare and Medicaid cover, what to do if HRT isn't covered."
 cluster: care
 primary_keyword: does insurance cover menopause care
 slug: insurance
@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-11"
+updated_at: "2026-11-26"
 change_log:
+  - { date: "2026-11-26", summary: "Opening answers \"Is HRT covered by insurance?\" directly; title and description name Marketplace, Medicare and Medicaid", material: true }
   - { date: "2026-11-11", summary: "Telehealth section now answers 'Do telehealth menopause clinics take my insurance?' directly, with Midi, Evernow and Alloy from their own pages; description mentions telehealth", material: true }
   - { date: "2026-11-09", summary: "Added sourced sections on what US plans cover, generic vs brand drug tiers, what to do if HRT isn't covered, and how to check your plan; new FAQs on Medicare, Medicaid and referrals; removed unsourced claims about why telehealth companies skip insurance", material: true }
   - { date: "2026-11-07", summary: "Published guide on insurance and menopause care access, with 2026 NHANES-based study", material: true }
@@ -53,7 +54,7 @@ faq:
     a: "Yes, according to a 2026 study using nationally representative US data. Women with Medicaid reported hormone therapy use at less than half the rate of women with private insurance (10.7% vs 20.7%), and had lower odds of use even after the researchers adjusted for other factors."
 ---
 
-US Marketplace health plans must cover outpatient visits and prescription drugs, and every state's Medicaid program covers outpatient prescriptions [@healthcare-gov-essential-health-benefits; @medicaid-gov-prescription-drugs]. What you pay for hormone therapy depends on your plan's drug list. On Medicare drug plans, most generic drugs sit on the cheapest tier [@medicare-how-drug-plans-work].
+Is HRT covered by insurance? Often, yes, if the exact hormone, dose and form is on your plan's drug list (formulary) [@healthcare-gov-prescription-medications]. US Marketplace health plans must cover outpatient visits and prescription drugs, and every state's Medicaid program covers outpatient prescriptions [@healthcare-gov-essential-health-benefits; @medicaid-gov-prescription-drugs]. On Medicare drug plans, most generic drugs sit on the cheapest tier [@medicare-how-drug-plans-work].
 
 ## What does insurance usually cover for menopause?
 

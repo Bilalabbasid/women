@@ -7669,3 +7669,18 @@
   funding_conflict: null
   verified: true
   notes: Last revised 05/15/2026. Read via WebFetch on 2026-11-18. Nausea is not listed as a separate word; "upset stomach" and "vomiting" are.
+
+- id: salpingectomy-ovarian-reserve-review-2024
+  title: "The Impact of Opportunistic Salpingectomy on Ovarian Reserve: A Systematic Review"
+  authors: []
+  publisher: Journal of Clinical Medicine (MDPI)
+  year: 2024
+  type: systematic_review
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC11173256/
+  doi: 10.3390/jcm13113296
+  accessed: 2026-11-26
+  population: Women having opportunistic salpingectomy (removal of the fallopian tubes) during hysterectomy for benign disease, tubal surgery before assisted reproduction, or caesarean section
+  key_finding: "Systematic review of 46 articles (29 on hysterectomy for benign uterine disease, 11 on tubal surgery and assisted reproduction stimulation cycles, 6 on salpingectomy at caesarean). Conclusion: opportunistic salpingectomy seems to have no short-term effect on ovarian function; there is a concern about potential long-term adverse effects on ovarian reserve that need further investigation. Most hysterectomy studies found no short-term change in ovarian reserve markers (AMH, FSH, antral follicle count), while four reported lower AMH or follicle count. Lack of consensus is attributed to small sample sizes and short post-operative follow-up, often limited to 3 to 6 months; the longest follow-up in several cited studies was 1 year. Age at menopause was not assessed."
+  funding_conflict: null
+  verified: true
+  notes: J Clin Med 2024 Jun 3;13(11):3296. Opened the PMC full text on 2026-11-26.

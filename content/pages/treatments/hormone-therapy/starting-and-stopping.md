@@ -1,5 +1,5 @@
 ---
-title: "Starting and stopping HRT"
+title: "When to stop HRT, and how to start it"
 seo_title: "When to stop HRT: no age limit, tapering, and what happens"
 meta_description: "There's no set age to stop HRT, and no need to stop at 65. NHS advice is usually to taper over 3 to 6 months. What happens after, and how to start."
 cluster: treatments
@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-17"
+updated_at: "2026-11-26"
 change_log:
+  - { date: "2026-11-26", summary: "Page heading leads with when to stop HRT, the search most readers arrive from", material: true }
   - { date: "2026-11-17", summary: "Title and description lead with when to stop HRT (no set age, no need to stop at 65) and tapering; added an at-a-glance summary of when to stop, age 60 or 65, tapering vs stopping at once, what happens after, restarting, and stopping after a breast cancer diagnosis", material: true }
   - { date: "2026-11-11", summary: "Added a 'When should you stop HRT?' section with a direct answer and the main reasons to review stopping; added NHS guidance on tapering over 3 to 6 months; sharper title and description", material: true }
   - { date: "2026-11-09", summary: "Rebuilt around common questions: how to start, blood tests, the first 3 months, how long to stay on HRT, tapering vs stopping suddenly, what happens after stopping, restarting; added a safety section and FAQs", material: true }

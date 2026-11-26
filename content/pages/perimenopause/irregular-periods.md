@@ -1,12 +1,12 @@
 ---
 title: "Irregular periods in perimenopause"
-seo_title: "Irregular periods in perimenopause: when to see a doctor"
-meta_description: "Periods every 21 days, late or skipped can all be part of perimenopause. See what's typical, which changes need a doctor, and what else can cause them."
+seo_title: "Irregular periods in perimenopause: every 2 weeks or after 40"
+meta_description: "Periods every 2 or 3 weeks, skipped for months, or heavier after 40 can all be perimenopause. What's typical, which changes need a doctor, and other causes."
 cluster: perimenopause
 primary_keyword: irregular periods perimenopause
 slug: irregular-periods
 page_type: guide
-secondary_keywords: [periods closer together perimenopause, skipped periods perimenopause, shorter cycles perimenopause, period every 21 days perimenopause]
+secondary_keywords: [periods closer together perimenopause, skipped periods perimenopause, shorter cycles perimenopause, period every 21 days perimenopause, period every 2 weeks perimenopause, period every 3 weeks, irregular periods after 40]
 search_intent: informational
 funnel_stage: worried
 symptom_tags: [irregular-periods, bleeding]
@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-11"
+updated_at: "2026-11-26"
 change_log:
+  - { date: "2026-11-26", summary: "Answers for searches on periods every 2 or 3 weeks and irregular periods after 40: fuller every-two-weeks answer (what a doctor checks, spotting, low iron, what to bring) and a new section on irregular periods after 40; title and description name those searches", material: true }
   - { date: "2026-11-11", summary: "Added a sourced answer on periods every 21 days (short cycles in early perimenopause, when to get checked) and more on seeing a doctor about irregular periods; sharper title and description", material: true }
   - { date: "2026-11-09", summary: "Added a sourced typical-vs-check table, answers on periods every two weeks, skipped months, other causes, pregnancy, how long it lasts and tests a doctor may do; one urgent box for real red flags", material: true }
   - { date: "2026-11-06", summary: "Published guide on irregular periods in perimenopause", material: true }
@@ -92,7 +93,7 @@ These are routine appointments, not emergencies, but don't put them off: abnorma
 Contact a clinician right away if you soak through one or more pads or tampons every hour for several hours in a row [@cdc-heavy-menstrual-bleeding], or bleeding makes you feel weak or lightheaded [@medlineplus-vaginal-uterine-bleeding]. Any bleeding after you've gone 12 months without a period also needs checking, even a small amount or a single episode [@nhs-postmenopausal-bleeding]. See [bleeding after menopause](/postmenopause/bleeding/).
 :::
 
-## Is it normal to have a period every 21 days in perimenopause?
+## Is it normal to have a period every 3 weeks (21 days) in perimenopause?
 
 It can be. Shorter cycles are common early in perimenopause: in a large US study, cycles of less than 21 days were common in the early stage [@harlow-menstruation-menopause-transition-2011]. UK and US guidance both say periods may come more often [@nhs-menopause-symptoms; @cleveland-clinic-perimenopause]. If your periods usually come less than 21 days apart, though, get them checked [@mayo-perimenopause-symptoms-causes-2026; @cleveland-clinic-perimenopause].
 
@@ -102,7 +103,24 @@ Get checked sooner if short cycles come with bleeding that lasts more than 7 day
 
 ## Is it normal to have a period every two weeks in perimenopause?
 
-Cycles can get shorter in perimenopause, but periods that usually come less than 21 days apart are a reason to see a healthcare professional [@mayo-perimenopause-symptoms-causes-2026]. A doctor can check whether this is the hormone changes of perimenopause or something else, such as a polyp [@acog-perimenopausal-bleeding-faq]. If heavy flow is the main problem, see [heavy periods in perimenopause](/perimenopause/heavy-periods/).
+It can happen, but it isn't something to just wait out. Cycles can get shorter in perimenopause, and cycles of less than 21 days were common early in the transition in a large US study [@harlow-menstruation-menopause-transition-2011]. Even so, periods that usually come less than 21 days apart are a reason to see a healthcare professional [@mayo-perimenopause-symptoms-causes-2026; @cleveland-clinic-perimenopause].
+
+- **What a doctor checks**: Whether it's the hormone changes of perimenopause or something else, such as a polyp, a thickened uterine lining or a thyroid problem [@acog-perimenopausal-bleeding-faq; @medlineplus-vaginal-uterine-bleeding].
+- **Bleeding between periods**: If the "period" every two weeks is really spotting or bleeding between periods, that's not normal and should be checked [@acog-perimenopausal-bleeding-faq].
+- **Low iron**: Bleeding this often can add up to enough blood loss to cause low iron, which can leave you tired or weak [@medlineplus-iron-deficiency-anemia].
+- **What to bring**: A few months of period dates and how many days you bled [@straw-10-2012]. The [symptom tracker](/tools/symptom-tracker/) keeps this on your device.
+
+If heavy flow is the main problem, see [heavy periods in perimenopause](/perimenopause/heavy-periods/).
+
+## Are irregular periods after 40 a sign of perimenopause?
+
+Often, yes. Irregular periods often start sometime in your 40s, though some people notice changes in their 30s and others not until their 50s [@mayo-perimenopause-symptoms-causes-2026]. Perimenopause usually begins in the mid-40s, and the average age of the last period in the US is 51 [@acog-perimenopausal-bleeding-faq].
+
+- **A sign of early perimenopause**: Cycle lengths that keep differing by 7 days or more from one cycle to the next [@mayo-perimenopause-symptoms-causes-2026].
+- **45 and over**: UK guidance says that in otherwise healthy people 45 or older, perimenopause can be identified without blood tests when hot flashes or sweats start along with any change in your periods [@nice-ng23-recommendations].
+- **Other symptoms**: Changes in your periods often come with hot flashes, sleep problems, mood changes, joint pain or vaginal dryness [@nice-ng23-recommendations]. See the [perimenopause symptoms list](/symptoms/).
+
+Perimenopause isn't the only cause after 40, so heavy, long or between-period bleeding still needs checking (see below). For timing, see [what age perimenopause starts](/perimenopause/age/).
 
 ## Can you skip periods for months and then get one?
 

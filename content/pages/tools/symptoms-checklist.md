@@ -1,6 +1,6 @@
 ---
 title: Perimenopause symptoms checklist
-seo_title: "Perimenopause symptoms checklist: save & print"
+seo_title: "Menopause symptom checker & checklist: save, print, no score"
 meta_description: "Tick the perimenopause and menopause symptoms you've noticed, save a dated list on your device and print it for your doctor. Free, no sign-up, no score."
 cluster: tools
 primary_keyword: perimenopause symptoms checklist
@@ -19,7 +19,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-08"
+updated_at: "2026-11-26"
 change_log:
   - { date: "2026-11-08", summary: "Quick answer first, Download PDF and add-to-tracker steps, cited FSH and hormonal-treatment guidance, accurate backup wording, UK crisis line, US spelling", material: true }
   - { date: "2026-11-06", summary: "First draft of the checklist and guide", material: true }

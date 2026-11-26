@@ -1,12 +1,12 @@
 ---
 title: Surgical menopause
-seo_title: "Surgical menopause: symptoms, why they hit harder, and HRT"
-meta_description: "Removing both ovaries brings sudden menopause, with symptoms that can start soon after surgery and be more severe. Before about 52, HRT is usually advised."
+seo_title: "Surgical menopause: symptoms, vs natural menopause, and HRT"
+meta_description: "Removing both ovaries brings sudden menopause, with stronger symptoms than natural menopause. Removing only the tubes doesn't. Why HRT is advised before 52."
 cluster: groups
 primary_keyword: surgical menopause
 slug: surgical-menopause
 page_type: group
-secondary_keywords: [menopause after oophorectomy, surgical menopause symptoms, surgical menopause HRT, is surgical menopause worse, how long does surgical menopause last]
+secondary_keywords: [menopause after oophorectomy, surgical menopause symptoms, surgical menopause HRT, is surgical menopause worse, how long does surgical menopause last, surgical menopause vs natural menopause, perimenopause after tube removal]
 search_intent: informational
 funnel_stage: worried
 symptom_tags: [hot-flashes, night-sweats, vaginal-dryness, low-libido]
@@ -18,8 +18,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-17"
+updated_at: "2026-11-26"
 change_log:
+  - { date: "2026-11-26", summary: "Added a surgical vs natural menopause comparison and an answer on whether removing the fallopian tubes causes menopause (2024 systematic review: no short-term effect on ovarian function; long-term data limited)", material: true }
   - { date: "2026-11-17", summary: "Title answers why symptoms hit harder after both ovaries are removed; description gives the timing and the HRT-to-about-52 advice; added an at-a-glance summary of what it is, when symptoms start, why they're worse, HRT, long-term risks and non-hormone options", material: true }
   - { date: "2026-11-15", summary: "Expanded: what surgical menopause is, symptoms and how soon they start, how long it lasts, long-term health risks, HRT after surgery (including BRCA), testosterone, options when hormones aren't advised; removed an uncited endometriosis progestogen claim and an uncited days-or-weeks timing", material: true }
   - { date: "2026-11-06", summary: "Published clinical guide on surgical menopause", material: true }
@@ -46,7 +47,7 @@ claims:
 safety_flags: [urgent_symptoms, cancer_history]
 cta_profile: specialist_group
 hub: /groups/
-sources: [nams-2022-hormone-therapy, fda-mht-labeling-request-2025, jmir-online-menopause-information-2025, nams-2023-nonhormone-therapy, cleveland-clinic-menopause-after-hysterectomy-2025, owh-early-premature-menopause-2026, nhs-types-of-hrt, nhs-early-menopause]
+sources: [nams-2022-hormone-therapy, salpingectomy-ovarian-reserve-review-2024, fda-mht-labeling-request-2025, jmir-online-menopause-information-2025, nams-2023-nonhormone-therapy, cleveland-clinic-menopause-after-hysterectomy-2025, owh-early-premature-menopause-2026, nhs-types-of-hrt, nhs-early-menopause]
 related: [/groups/, /groups/hysterectomy-ovaries-retained/, /treatments/hormone-therapy/, /postmenopause/bone-health/, /tools/treatment-questions/]
 faq:
   - q: Is a hysterectomy the same as surgical menopause?
@@ -77,6 +78,21 @@ Surgical menopause is menopause caused by an operation to remove both ovaries (*
 A hysterectomy on its own is different. If you keep your ovaries, you typically won't go through menopause after the operation, although a small number of people get symptoms because surgery can affect blood flow to an ovary [@cleveland-clinic-menopause-after-hysterectomy-2025]. See [hysterectomy with ovaries retained](/groups/hysterectomy-ovaries-retained/).
 
 When surgery happens before 45, it also counts as [early menopause](/groups/early-menopause/), and before 40 as premature menopause [@owh-early-premature-menopause-2026].
+
+### Surgical vs natural menopause: what's different?
+
+| What changes | Natural menopause | Surgical menopause |
+|---|---|---|
+| **How hormones fall** | Gradually, over several years of perimenopause [@nams-2022-hormone-therapy] | All at once, when both ovaries are removed [@nams-2022-hormone-therapy] |
+| **Testosterone** | No big drop [@nams-2022-hormone-therapy] | Falls sharply too [@nams-2022-hormone-therapy] |
+| **Symptoms** | Build up over time | Start soon after surgery and are often stronger [@cleveland-clinic-menopause-after-hysterectomy-2025] |
+| **HRT** | Depends on your symptoms, age and health [@nams-2022-hormone-therapy] | Recommended until about 52 if it happens earlier, unless there's a reason to avoid it [@nams-2022-hormone-therapy] |
+
+## Does removing your fallopian tubes cause menopause?
+
+No. Surgical menopause comes from removing both ovaries; removing only the fallopian tubes (salpingectomy) leaves the ovaries in place [@nams-2022-hormone-therapy; @salpingectomy-ovarian-reserve-review-2024]. A 2024 systematic review of 46 studies found that removing the tubes during other surgery seems to have no short-term effect on how the ovaries work [@salpingectomy-ovarian-reserve-review-2024].
+
+The evidence has limits. Most studies followed people for only 3 to 6 months after surgery, and the authors say possible long-term effects on the ovaries need more research [@salpingectomy-ovarian-reserve-review-2024]. If you notice period changes or hot flashes in the years after tube removal, they may simply be the usual timing of [perimenopause](/perimenopause/), but raise them with your doctor. If you also had a hysterectomy, see [hysterectomy with ovaries retained](/groups/hysterectomy-ovaries-retained/).
 
 ## What are the symptoms of surgical menopause?
 

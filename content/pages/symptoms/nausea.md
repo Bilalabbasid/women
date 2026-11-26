@@ -1,6 +1,6 @@
 ---
 title: Nausea in perimenopause and menopause
-seo_title: "Menopause nausea: causes, HRT and when to worry"
+seo_title: "Menopause nausea: with hot flashes, from HRT, and when to worry"
 meta_description: "Nausea isn't a proven menopause symptom, but HRT and some hot flash medicines can cause it. Other causes to rule out, how to ease it and when to get help."
 cluster: symptoms
 primary_keyword: menopause nausea
@@ -17,7 +17,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-18"
+updated_at: "2026-11-26"
 change_log:
   - { date: "2026-11-18", summary: "Published guide to nausea in perimenopause and menopause: what research does and doesn't show, nausea as a side effect of HRT and non-hormonal hot flash medicines, nausea after eating, pregnancy and other causes to rule out, self-help and red-flag signs", material: true }
 evidence_grade: limited

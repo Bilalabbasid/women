@@ -1,6 +1,6 @@
 ---
 title: "How much does HRT cost?"
-seo_title: "How much does HRT cost? 2026 prices without insurance"
+seo_title: "Hormone therapy (HRT) cost: 2026 prices without insurance"
 meta_description: "Estradiol patches cost about $37 to $69 for 4 weeks without insurance (GoodRx, Nov 2026). See pill, gel and progesterone prices, visit fees, ways to pay less."
 cluster: care
 primary_keyword: how much does hrt cost
@@ -17,7 +17,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-11"
+updated_at: "2026-12-05"
 change_log:
   - { date: "2026-11-11", summary: "Added 'How much is Inner Balance HRT?' (its own pages publish no price; what they do say about the product and billing); clinic-quote checklist now covers it; title leads with the main question", material: true }
   - { date: "2026-11-09", summary: "Re-checked GoodRx prices and added a price table for pills, patches, gel, vaginal estrogen and progesterone; added question headings on cost without insurance, price swings, paying less and comparing clinics (including Elite HRT); new FAQs on coverage, 90-day fills and HSA/FSA", material: true }

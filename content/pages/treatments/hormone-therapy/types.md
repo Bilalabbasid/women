@@ -1,6 +1,6 @@
 ---
 title: "Types of HRT and the main HRT medications"
-seo_title: "Types of HRT medication: names, forms and how they differ"
+seo_title: "Types of HRT: medications, forms and how they differ"
 meta_description: "HRT medications include estrogen (estradiol and others), progestogens and combined products. See FDA-approved types and forms: pill, patch, gel, spray, ring."
 cluster: treatments
 primary_keyword: types of hrt
@@ -17,7 +17,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-15"
+updated_at: "2026-12-05"
 change_log:
   - { date: "2026-11-15", summary: "Added a cited table of the main FDA-listed HRT medications (estrogens, progestogens, combined products) with their forms, a note on non-hormone prescription options, and an FAQ on estradiol; title leads with HRT medication", material: true }
   - { date: "2026-11-09", summary: "Rebuilt around common questions: systemic vs vaginal HRT, who gets estrogen-only vs combined, sequential vs continuous, a cited table of forms (pill, patch, gel, spray, ring), which type is best, and bioidentical options", material: true }

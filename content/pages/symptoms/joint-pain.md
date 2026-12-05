@@ -1,6 +1,6 @@
 ---
 title: Joint and muscle pain in menopause
-seo_title: "Menopause joint pain: why your joints ache & what helps"
+seo_title: "Menopause joint pain: what it feels like, why, what helps"
 meta_description: "Yes, menopause can cause joint pain: over 70% of women get muscle or joint symptoms as estrogen falls. Why joints ache, what to rule out, what helps."
 cluster: symptoms
 primary_keyword: menopause joint pain
@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-16"
+updated_at: "2026-12-05"
 change_log:
+  - { date: "2026-12-05", summary: "Added \"What does menopause joint pain feel like?\" (aching and stiffness, pain that moves or settles in one joint, swelling, when morning stiffness needs checking); title names it", material: true }
   - { date: "2026-11-16", summary: "Answered the searches this page appears for: why joints hurt in menopause, whether perimenopause causes stiffness, the musculoskeletal syndrome of menopause, symptoms that come with it and how to treat it", material: true }
   - { date: "2026-11-08", summary: "Added WHI estrogen trial results, sourced causes to rule out, and a sourced when-to-see-a-doctor section with red flags; removed unsourced claims", material: true }
   - { date: "2026-11-06", summary: "Published clinical guide on joint and muscle pain in menopause", material: true }
@@ -61,6 +62,17 @@ faq:
 Yes, aching joints and muscles can be part of perimenopause and menopause: UK guidelines and the NHS list joint and muscle pain as a symptom [@nice-ng23-recommendations; @nhs-menopause-symptoms]. Keep moving, because strength training has good trial evidence for building strength and bone [@liftmor-trial-bone-density]. New or lasting pain is worth checking, as arthritis and thyroid problems can feel similar.
 
 The UK NICE menopause guideline (NG23) groups joint and muscle pain under "musculoskeletal symptoms," alongside hot flashes and mood changes [@nice-ng23-recommendations]. Learn more about [perimenopause](/perimenopause/) and [menopause](/menopause/).
+
+## What does menopause joint pain feel like?
+
+Usually like aching and stiffness in your joints and muscles, rather than one sharp injury. Joint pains and muscle aches are both listed as menopause symptoms [@nhs-menopause-symptoms; @nice-ng23-recommendations].
+
+- **Where**: The pain can move from place to place, or settle in particular joints, such as a shoulder [@harvard-musculoskeletal-syndrome-menopause-2026].
+- **Swelling**: Some swelling is common. In a large US trial of women past menopause who had had a hysterectomy, about 77% reported joint pain and 40% joint swelling when they joined [@chlebowski-whi-estrogen-joint-symptoms-2013].
+- **Stiffness**: Stiffness that lasts more than 30 minutes after you wake up is a reason to see a doctor, as it can point to other causes such as arthritis [@nhs-joint-pain].
+- **Body aches**: Falling estrogen affects joints, ligaments, tendons and muscles together, so it can feel like general body aches [@harvard-musculoskeletal-syndrome-menopause-2026].
+
+Get urgent help the same day if a painful joint is hot and swollen, or you also have a fever or feel shivery and unwell [@nhs-joint-pain].
 
 ## Why do joints hurt during menopause?
 

@@ -1,6 +1,6 @@
 ---
 title: "What to ask your doctor about perimenopause"
-seo_title: "24 questions to ask your doctor about HRT and perimenopause"
+seo_title: "24 questions to ask your doctor about perimenopause"
 meta_description: "Ask first if HRT suits your age and health: benefits usually outweigh risks under 60 or within 10 years of menopause. Then type, risks, side effects, cost."
 cluster: perimenopause
 primary_keyword: questions to ask doctor about perimenopause
@@ -17,7 +17,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-17"
+updated_at: "2026-12-05"
 change_log:
   - { date: "2026-11-17", summary: "Title gives the number of questions (24) and covers both HRT and perimenopause; description opens with the first question to ask and why; added an at-a-glance list of the key HRT questions", material: true }
   - { date: "2026-11-15", summary: "Added a link to the black cohosh evidence review", material: false }

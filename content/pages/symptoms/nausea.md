@@ -17,7 +17,7 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-26"
+updated_at: "2026-12-05"
 change_log:
   - { date: "2026-11-18", summary: "Published guide to nausea in perimenopause and menopause: what research does and doesn't show, nausea as a side effect of HRT and non-hormonal hot flash medicines, nausea after eating, pregnancy and other causes to rule out, self-help and red-flag signs", material: true }
 evidence_grade: limited
@@ -66,7 +66,7 @@ Nausea isn't an established symptom of perimenopause or menopause, and research 
 - **What helps**: Fresh air, sips of a cold drink, ginger or peppermint tea, and smaller, more frequent meals [@nhs-feeling-sick-nausea].
 - **Emergency signs**: Sudden nausea with chest pain, pain spreading to your arms, back, neck or jaw, or shortness of breath could be a heart attack [@nhs-feeling-sick-nausea].
 
-## Is nausea a sign of perimenopause or menopause?
+## Is nausea a symptom of menopause or perimenopause?
 
 Probably not on its own, though the honest answer is that nobody knows for sure. A 2025 review mapped all the research it could find on digestive symptoms in natural perimenopause and postmenopause. It found 122 studies, but most looked at constipation (58 studies); only 19 included nausea and 4 included vomiting [@shaw-gi-symptoms-menopause-scoping-review-2025]. The authors point out that digestive symptoms are not recognized as key menopause symptoms in international or UK guidelines, partly because the standard menopause symptom questionnaires leave them out [@shaw-gi-symptoms-menopause-scoping-review-2025]. The NHS list of menopause symptoms doesn't include nausea either [@nhs-menopause-symptoms].
 

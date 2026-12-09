@@ -1,6 +1,6 @@
 ---
 title: "Menopause treatments: evidence-graded options"
-seo_title: "Menopause treatment options: what works, compared"
+seo_title: "Menopause treatment options in 2027: what works, compared"
 meta_description: "Menopause treatment options compared: hormone therapy, non-hormonal prescriptions, vaginal estrogen and CBT, with the evidence, costs and safety of each."
 cluster: treatments
 primary_keyword: menopause treatment options

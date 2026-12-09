@@ -1,6 +1,6 @@
 ---
 title: "Sleepwear for night sweats: how to choose"
-seo_title: "Best sleepwear for night sweats: what the evidence says"
+seo_title: "Best sleepwear for night sweats in 2027: what evidence says"
 meta_description: "The best sleepwear for night sweats is loose, light and breathable, worn in layers. No fabric is proven best. What studies show on cooling pajamas and bedding."
 cluster: care
 primary_keyword: sleepwear for night sweats

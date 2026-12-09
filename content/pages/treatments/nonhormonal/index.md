@@ -1,6 +1,6 @@
 ---
 title: Non-hormonal treatments for hot flashes in menopause
-seo_title: "Non-hormonal treatments for hot flashes: what works (2026)"
+seo_title: "Non-hormonal treatments for hot flashes: what works (2027)"
 meta_description: "Three non-hormonal medicines are FDA-approved for hot flashes: Brisdelle, Veozah and Lynkuet. Compare with antidepressants, gabapentin, CBT and supplements."
 cluster: treatments
 primary_keyword: non hormonal treatment for hot flashes

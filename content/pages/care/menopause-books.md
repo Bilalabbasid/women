@@ -1,6 +1,6 @@
 ---
 title: "Menopause books worth reading, chosen by evidence"
-seo_title: "Best menopause books: Gunter, Haver and Sims compared"
+seo_title: "Best menopause books for 2027: Gunter, Haver, Sims compared"
 meta_description: "The Menopause Manifesto, The New Menopause or Next Level? Who wrote each book, what it covers, who it suits, and which 2025 HRT changes it predates."
 cluster: care
 primary_keyword: best menopause books

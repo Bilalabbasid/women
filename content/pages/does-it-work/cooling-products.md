@@ -1,6 +1,6 @@
 ---
 title: "Cooling your bed: fans, sheets, and climate systems compared"
-seo_title: "Cooling products for hot flashes: 6 options compared"
+seo_title: "Cooling products for hot flashes in 2027: 6 options compared"
 meta_description: "Fans, cooling sheets and bed cooling systems can make nights more comfortable but haven't been shown to cut hot flashes. 6 compared, plus what works."
 cluster: does-it-work
 primary_keyword: cooling products for hot flashes

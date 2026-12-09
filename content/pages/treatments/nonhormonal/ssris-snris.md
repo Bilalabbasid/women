@@ -1,6 +1,6 @@
 ---
 title: "SSRIs and SNRIs for hot flashes: which antidepressants work"
-seo_title: "SSRIs for hot flashes: which work best, and which don't"
+seo_title: "SSRIs for hot flashes in 2027: which work best, which don't"
 meta_description: "Low-dose paroxetine is the only SSRI FDA-approved for hot flashes; escitalopram, citalopram and venlafaxine work too. Zoloft hasn't shown clear benefit."
 cluster: treatments
 primary_keyword: ssri for hot flashes

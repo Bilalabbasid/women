@@ -1,6 +1,6 @@
 ---
 title: Hormone therapy (HRT) for menopause
-seo_title: "Hormone therapy (HRT) for women in menopause: is it safe?"
+seo_title: "Hormone therapy (HRT) for women in menopause: safe in 2027?"
 meta_description: "Hormone replacement therapy (HRT) for women is the top hot flash treatment. Who it suits, the real risks after the 2026 FDA label change, types and cost."
 cluster: treatments
 primary_keyword: hormone replacement therapy

@@ -14,7 +14,9 @@
  */
 import { loadContent, DEFAULT_CONTENT_ROOT } from '../src/lib/content/loader';
 import { publishProblems, isPublishable } from '../src/lib/content/gate';
-import { renderMarkdown } from '../src/lib/content/markdown';
+import fs from 'node:fs';
+import path from 'node:path';
+import { renderMarkdown, ARTICLE_IMAGE_RE } from '../src/lib/content/markdown';
 import { findBannedPhrases } from '../src/lib/content/banned-phrases';
 import { STATIC_PUBLIC_PATHS } from '../src/lib/content/site-data';
 import { loadToolLogic, toolApprovalProblems } from '../src/lib/tools/logic';
@@ -80,6 +82,18 @@ for (const page of store.pages) {
     continue;
   }
   if (rendered.hasH1) r.error(file, 'body contains an H1: the title is the only H1');
+
+  // Article images: local WebP under /images/articles/, with alt text, and the file exists.
+  // (The renderer silently drops any other image, so a mistake here would hide it.)
+  for (const m of page.body.matchAll(/!\[([^\]]*)\]\(\s*([^)\s]+)(?:\s+"[^"]*")?\s*\)/g)) {
+    const [, alt, src] = m;
+    if (!alt.trim()) r.error(file, `image ${src} has no alt text`);
+    if (!ARTICLE_IMAGE_RE.test(src)) {
+      r.error(file, `image ${src} must be a .webp under /images/articles/<folder>/ (lowercase, hyphens)`);
+    } else if (!fs.existsSync(path.join(process.cwd(), 'public', src))) {
+      r.error(file, `image ${src} not found in public/`);
+    }
+  }
   for (const id of rendered.citations) {
     if (!fm.sources.includes(id)) r.error(file, `body cites [@${id}] but it is not in the page's sources list`);
   }

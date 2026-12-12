@@ -3707,12 +3707,12 @@
   type: regulator_label
   url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=258e1602-a3cf-4ccc-ca80-73dbbfb812ff
   doi: null
-  accessed: 2026-11-09
+  accessed: 2026-12-11
   population: Women with menopausal symptoms and other estrogen-related indications
-  key_finding: "Indications: 1.1 treatment of moderate to severe vasomotor symptoms due to menopause; 1.2 treatment of moderate to severe symptoms of vulvar and vaginal atrophy due to menopause; 1.3 hypoestrogenism due to hypogonadism, castration or primary ovarian failure; 1.4 and 1.5 palliation of certain breast and prostate cancers; 1.6 prevention of postmenopausal osteoporosis. Boxed warning (version read): endometrial cancer, cardiovascular disorders, breast cancer and probable dementia."
+  key_finding: "Indications: 1.1 treatment of moderate to severe vasomotor symptoms due to menopause; 1.2 treatment of moderate to severe symptoms of vulvar and vaginal atrophy due to menopause; 1.3 hypoestrogenism due to hypogonadism, castration or primary ovarian failure; 1.4 and 1.5 palliation of certain breast and prostate cancers; 1.6 prevention of postmenopausal osteoporosis. Section 3 tablet strengths: 0.3 mg, 0.45 mg, 0.625 mg, 0.9 mg and 1.25 mg. Section 2: 'Generally, women should be started at 0.3 mg PREMARIN daily' for vasomotor symptoms; patients should be treated with the lowest effective dose; continuous daily or cyclic (25 days on, 5 days off) dosing; 'when estrogen therapy is prescribed for a postmenopausal woman with a uterus, a progestin should be considered to reduce the risk of endometrial cancer'; 'A woman without a uterus does not need progestin'; 'PREMARIN may be taken without regard to meals.' Section 4 contraindications: undiagnosed abnormal genital bleeding; known, suspected or past breast cancer except in appropriately selected patients treated for metastatic disease; estrogen-dependent neoplasia; active or past DVT or PE; active or past arterial thromboembolic disease such as stroke or heart attack; known anaphylactic reaction or angioedema with PREMARIN; liver impairment or disease; protein C, protein S or antithrombin deficiency or other thrombophilic disorders. Highlights: most common adverse reactions (5% or more) are abdominal pain, asthenia, pain, back pain, headache, flatulence, nausea, depression, insomnia, breast pain, endometrial hyperplasia, leucorrhea, vaginal hemorrhage and vaginitis. Patient Information: 'Take one PREMARIN tablet at the same time each day'; take with or without food; if you miss a dose, take it as soon as possible, but if it is almost time for the next dose skip the missed dose, and do not take 2 doses at the same time. Boxed warning in the version read (revised 4/2025): endometrial cancer, cardiovascular disorders, breast cancer and probable dementia."
   funding_conflict: Manufacturer-issued label (FDA-approved text)
   verified: true
-  notes: "DailyMed version read shows 'Revised: 4/2025' and the older boxed warning; FDA approved boxed-warning changes to some hormone therapy labels in 2026 (fda-mht-labeling-changes-2026), so cite this only for the indications, not the boxed warning wording."
+  notes: "DailyMed page 'Updated June 4, 2026' still shows the label 'Revised: 4/2025' with the older four-part boxed warning (endometrial cancer, cardiovascular disorders, breast cancer, probable dementia). FDA requested boxed-warning changes in November 2025 and approved the first six products' changes in February 2026 (fda-mht-labeling-changes-2026); describe the boxed warning only as what this DailyMed version shows. Professional and consumer views read on 2026-12-11."
 
 - id: owh-menopause-treatment-2026
   title: Menopause treatment
@@ -7684,3 +7684,18 @@
   funding_conflict: null
   verified: true
   notes: J Clin Med 2024 Jun 3;13(11):3296. Opened the PMC full text on 2026-11-26.
+
+- id: prempro-prescribing-information
+  title: "PREMPRO and PREMPHASE (conjugated estrogens/medroxyprogesterone acetate) prescribing information"
+  authors: []
+  publisher: Wyeth Pharmaceuticals LLC, a subsidiary of Pfizer Inc. (DailyMed, U.S. National Library of Medicine)
+  year: 2025
+  type: regulator_label
+  url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=fd0c0836-5d23-2183-da81-9dc7f4287052
+  doi: null
+  accessed: 2026-12-11
+  population: Postmenopausal women with a uterus
+  key_finding: "Section 1: indicated in a woman with a uterus for 1.1 treatment of moderate to severe vasomotor symptoms due to menopause, 1.2 treatment of moderate to severe vulvar and vaginal atrophy due to menopause, and 1.3 prevention of postmenopausal osteoporosis. Section 3: PREMPRO tablets 0.3 mg conjugated estrogens (CE)/1.5 mg medroxyprogesterone acetate (MPA), 0.45 mg/1.5 mg, 0.625 mg/2.5 mg and 0.625 mg/5 mg; PREMPHASE is two tablets: 0.625 mg CE taken on days 1 through 14, and 0.625 mg CE/5 mg MPA taken on days 15 through 28. Section 2: 'PREMPRO therapy consists of a single tablet to be taken orally once daily'; section 2 gives no time-of-day or food instruction. Patient Information: 'Take one PREMPRO or PREMPHASE tablet at the same time each day'; if you miss a dose, take it as soon as possible, but if it is almost time for the next dose skip the missed dose and go back to the normal schedule; do not take 2 doses at the same time. Section 4 contraindications: undiagnosed abnormal genital bleeding; breast cancer or a history of it; estrogen-dependent neoplasia; active or past DVT or PE; active or past arterial thromboembolic disease such as stroke or heart attack; known anaphylactic reaction or angioedema to the product; liver impairment or disease; protein C, protein S or antithrombin deficiency or other thrombophilic disorders. Highlights: most common adverse reactions (more than 5%) are abdominal pain, asthenia, back pain, headache, flatulence, nausea, depression, pruritus, breast pain, dysmenorrhea and leukorrhea. Section 6.1 Table 1, PREMPRO 0.625 mg/2.5 mg (n=340): breast pain 32%, headache 19%, abdominal pain 10%, nausea 8%, flatulence 7%. Boxed warning in the version read: 'WARNING: CARDIOVASCULAR DISORDERS, BREAST CANCER, ENDOMETRIAL CANCER and PROBABLE DEMENTIA'."
+  funding_conflict: null
+  verified: true
+  notes: "Label 'Revised: 4/2025'; DailyMed page 'Updated April 28, 2026'. Patient Information wording read verbatim in the consumer view on 2026-12-11. The boxed warning shown predates the FDA's 2026 labeling changes for some products (fda-mht-labeling-changes-2026); describe it only as what this version shows."

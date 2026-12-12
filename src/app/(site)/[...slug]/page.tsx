@@ -135,7 +135,7 @@ export default async function ContentPageRoute({ params }: { params: Promise<{ s
     </div>
   ) : null;
   const ld = [
-    contentPageLd(page, store),
+    contentPageLd(page, store, undefined, rendered.images.map((i) => i.src)),
     breadcrumbLd(crumbs),
     ...(faq.length ? [faqLd(faq)!] : []),
     // One WebApplication per tool guide: where the tool renders on the page, or the

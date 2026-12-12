@@ -29,6 +29,10 @@ import { GRADE_LABELS } from '../grades/labels';
  *    hand-copied into a page, so it can't drift from the real registry).
  *  - Internal links to pages that aren't in this build (drafts) render as
  *    plain text, so published pages never link to drafts.
+ *  - Images: `![alt](/images/articles/<page>/<name>.webp "caption")` on its own line
+ *    becomes a <figure> with a fixed 1600x900 size (no layout shift), lazy loading
+ *    and an optional caption. Only local .webp files under /images/articles/ with alt
+ *    text are kept; anything else is dropped (validate:source reports it).
  *  - External links get rel="noopener" and are followed. The site carries no
  *    affiliate, sponsored or tracked links (scripts/validate-free.ts).
  */
@@ -62,6 +66,58 @@ export interface RenderResult {
   questionLists: number;
   /** Plain text of the body, for search and phrase checks. */
   text: string;
+  /** Article images kept in the page, in order. */
+  images: ArticleImage[];
+}
+
+export interface ArticleImage {
+  src: string;
+  alt: string;
+}
+
+/** Article images are local WebP files under /images/articles/, drawn at 16:9. */
+export const ARTICLE_IMAGE_RE = /^\/images\/articles\/[a-z0-9-]+\/[a-z0-9-]+\.webp$/;
+export const ARTICLE_IMAGE_SIZE = { width: 1600, height: 900 } as const;
+
+/**
+ * Turns a paragraph holding only an image into <figure>, gives every kept image a
+ * fixed size and lazy loading, and drops images that aren't local article WebPs
+ * or have no alt text.
+ */
+function rehypeArticleImages(images: ArticleImage[]) {
+  return () => (tree: HRoot) => {
+    visit(tree, 'element', (node: Element, index, parent) => {
+      if (node.tagName !== 'img' || !parent || index === undefined) return;
+      const src = String(node.properties?.src ?? '');
+      const alt = String(node.properties?.alt ?? '').trim();
+      if (!ARTICLE_IMAGE_RE.test(src) || !alt) {
+        (parent as Element).children.splice(index, 1);
+        return [SKIP, index];
+      }
+      const caption = node.properties?.title ? String(node.properties.title).trim() : '';
+      node.properties = {
+        src,
+        alt,
+        width: ARTICLE_IMAGE_SIZE.width,
+        height: ARTICLE_IMAGE_SIZE.height,
+        loading: 'lazy',
+        decoding: 'async',
+      };
+      images.push({ src, alt });
+      const p = parent as Element;
+      const alone =
+        p.type === 'element' &&
+        p.tagName === 'p' &&
+        p.children.every((c) => c === node || (c.type === 'text' && !c.value.trim()));
+      if (alone) {
+        p.tagName = 'figure';
+        p.properties = { className: ['article-figure'] };
+        p.children = [node];
+        if (caption) p.children.push({ type: 'element', tagName: 'figcaption', properties: {}, children: [{ type: 'text', value: caption }] });
+      }
+      return SKIP;
+    });
+  };
 }
 
 /** Interactive tools that content pages may embed with ::tool{id="..."}. */
@@ -214,7 +270,7 @@ function remarkDirectivesToHtml() {
   };
 }
 
-function rehypeLinksAndCollect(opts: RenderOptions, result: Omit<RenderResult, 'html' | 'text' | 'citations'>) {
+function rehypeLinksAndCollect(opts: RenderOptions, result: Omit<RenderResult, 'html' | 'text' | 'citations' | 'images'>) {
   return () => (tree: HRoot) => {
     visit(tree, 'element', (node: Element, index, parent) => {
       if (node.tagName === 'h1') result.hasH1 = true;
@@ -354,8 +410,9 @@ export function renderMarkdown(markdown: string, opts: RenderOptions): RenderRes
   const citations: string[] = [];
   const partial = { headings: [], links: [], hasH1: false, urgentSections: 0, questionLists: 0 } as Omit<
     RenderResult,
-    'html' | 'text' | 'citations'
+    'html' | 'text' | 'citations' | 'images'
   >;
+  const images: ArticleImage[] = [];
 
   // Strip HTML comments.
   const preprocessed = markdown.replace(/<!--[\s\S]*?-->/g, '');
@@ -369,6 +426,7 @@ export function renderMarkdown(markdown: string, opts: RenderOptions): RenderRes
     .use(remarkRehype)
     .use(rehypeSlug)
     .use(rehypeLinksAndCollect(opts, partial))
+    .use(rehypeArticleImages(images))
     .use(rehypeArticleStructure())
     .use(rehypeStringify);
 
@@ -382,5 +440,5 @@ export function renderMarkdown(markdown: string, opts: RenderOptions): RenderRes
     )
     .replace(/<\/table>/g, '</table></div>');
   const text = html.replace(/<[^>]+>/g, ' ').replace(/&[a-z#0-9]+;/gi, ' ').replace(/\s+/g, ' ').trim();
-  return { ...partial, html, text, citations };
+  return { ...partial, html, text, citations, images };
 }

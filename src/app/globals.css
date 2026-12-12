@@ -186,6 +186,24 @@
 .prose > * + * {
   margin-top: 1.1em;
 }
+/* Article images: fixed 16:9 box so the page never jumps while they load. */
+.prose .article-figure {
+  margin-block: 1.6em;
+}
+.prose .article-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: 0.75rem;
+  background: var(--rule);
+}
+.prose .article-figure figcaption {
+  margin-top: 0.5rem;
+  font-size: var(--fs-small, 0.875rem);
+  color: var(--ink-muted);
+}
 .prose p,
 .prose li {
   text-wrap: pretty;

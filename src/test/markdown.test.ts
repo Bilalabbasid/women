@@ -75,3 +75,21 @@ describe('markdown renderer', () => {
     expect(() => render(':::buy-now\nx\n:::')).toThrow(/Unknown content directive/);
   });
 });
+
+describe('article images', () => {
+  it('turns a local article WebP on its own line into a sized, lazy figure with a caption', () => {
+    const r = render('Intro.\n\n![A woman stretching her shoulder](/images/articles/joint-pain/stretch.webp "Morning stretches")\n\nMore.');
+    expect(r.html).toContain('<figure class="article-figure">');
+    expect(r.html).toMatch(/<img src="\/images\/articles\/joint-pain\/stretch.webp" alt="A woman stretching her shoulder" width="1600" height="900" loading="lazy" decoding="async">/);
+    expect(r.html).toContain('<figcaption>Morning stretches</figcaption>');
+    expect(r.images).toEqual([{ src: '/images/articles/joint-pain/stretch.webp', alt: 'A woman stretching her shoulder' }]);
+  });
+
+  it('drops images from other sites, other formats, or with no alt text', () => {
+    const r = render(
+      '![Outside](https://example.com/a.webp)\n\n![Wrong type](/images/articles/x/a.png)\n\n![](/images/articles/x/a.webp)',
+    );
+    expect(r.html).not.toContain('<img');
+    expect(r.images).toEqual([]);
+  });
+});

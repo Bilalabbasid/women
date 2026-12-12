@@ -90,7 +90,12 @@ function personLd(p: Person): Json {
   };
 }
 
-export function contentPageLd(page: ContentPage, store: Pick<ContentStore, 'sources' | 'people'>, c: SiteConfig = SITE): Json {
+export function contentPageLd(
+  page: ContentPage,
+  store: Pick<ContentStore, 'sources' | 'people'>,
+  c: SiteConfig = SITE,
+  articleImages: string[] = [],
+): Json {
   const { fm } = page;
   const url = absoluteUrl(page.url, c);
   const type = page.isMedical ? 'MedicalWebPage' : fm.page_type === 'legal' ? 'WebPage' : 'Article';
@@ -114,7 +119,8 @@ export function contentPageLd(page: ContentPage, store: Pick<ContentStore, 'sour
     // Real dates from the page's own change log: first entry, and latest material change.
     datePublished: fm.change_log.map((e) => e.date).sort()[0] ?? fm.updated_at,
     dateModified: fm.change_log.filter((e) => e.material).map((e) => e.date).sort().at(-1) ?? fm.updated_at,
-    image: absoluteUrl(`/og${page.url}`, c),
+    // The page's social card, then any illustrations in the article itself.
+    image: [absoluteUrl(`/og${page.url}`, c), ...articleImages.map((src) => absoluteUrl(src, c))],
   };
   if (reviewIsReal) {
     ld.lastReviewed = fm.reviewed_at;

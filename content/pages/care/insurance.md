@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-26"
+updated_at: "2026-12-16"
 change_log:
+  - { date: "2026-12-16", summary: "Added whether insurance covers a menopause weight loss program: obesity counseling on Marketplace plans and Medicare Part B, the BMI threshold, and weight loss medicines", material: true }
   - { date: "2026-11-26", summary: "Opening answers \"Is HRT covered by insurance?\" directly; title and description name Marketplace, Medicare and Medicaid", material: true }
   - { date: "2026-11-11", summary: "Telehealth section now answers 'Do telehealth menopause clinics take my insurance?' directly, with Midi, Evernow and Alloy from their own pages; description mentions telehealth", material: true }
   - { date: "2026-11-09", summary: "Added sourced sections on what US plans cover, generic vs brand drug tiers, what to do if HRT isn't covered, and how to check your plan; new FAQs on Medicare, Medicaid and referrals; removed unsourced claims about why telehealth companies skip insurance", material: true }
@@ -41,7 +42,7 @@ claims:
 safety_flags: []
 cta_profile: care_access
 hub: /care/
-sources: [chesnokova-insurance-mht-disparity-2026, healthcare-gov-essential-health-benefits, healthcare-gov-prescription-medications, medicare-how-drug-plans-work, medicaid-gov-prescription-drugs, goodrx-estradiol-prices-2026-11-08, goodrx-progesterone-pricing-2026, midi-health-pricing-2026, alloy-insurance-2026, healthcare-gov-referral-glossary, healthcare-gov-plan-types, evernow-pricing-2026, evernow-own-site-2026]
+sources: [chesnokova-insurance-mht-disparity-2026, healthcare-gov-essential-health-benefits, healthcare-gov-prescription-medications, medicare-how-drug-plans-work, medicaid-gov-prescription-drugs, goodrx-estradiol-prices-2026-11-08, goodrx-progesterone-pricing-2026, healthcare-gov-preventive-care-adults-2026, medicare-obesity-behavioral-therapy-2026, uspstf-adult-obesity-interventions-2018, midi-health-pricing-2026, alloy-insurance-2026, healthcare-gov-referral-glossary, healthcare-gov-plan-types, evernow-pricing-2026, evernow-own-site-2026]
 related: [/care/, /care/hrt-cost/, /care/find-a-menopause-specialist/, /compare/, /tools/treatment-questions/]
 faq:
   - q: Does Medicare cover hormone therapy for menopause?
@@ -88,6 +89,17 @@ You can ask your plan for an exception. If a drug isn't on your Marketplace plan
 - **Request an exception**: your prescriber gives the medical reason, for example that covered drugs would work less well or cause harmful side effects [@healthcare-gov-prescription-medications; @medicare-how-drug-plans-work]
 - **Appeal a denial**: on a Marketplace plan, an independent third party reviews the appeal [@healthcare-gov-prescription-medications]
 - **Compare the cash price**: GoodRx listed 90 generic estradiol tablets at about $20 to $47 without insurance in November 2026 [@goodrx-estradiol-prices-2026-11-08]; see our [HRT cost guide](/care/hrt-cost/) for other forms
+
+## Does insurance cover a menopause weight loss program?
+
+Insurance may cover weight loss counseling, but based on your body mass index (BMI) rather than menopause. Obesity screening and counseling is on the list of preventive services that all US Marketplace plans must cover, generally at no cost when you use an in-network provider [@healthcare-gov-preventive-care-adults-2026].
+
+- **Who it's for**: The US Preventive Services Task Force recommends that clinicians offer, or refer people to, intensive behavioral programs at a BMI of 30 or higher [@uspstf-adult-obesity-interventions-2018].
+- **Medicare**: Part B covers obesity screening and counseling if your BMI is 30 or more and you get it from a primary care provider in a primary care setting. You pay nothing if they accept assignment [@medicare-obesity-behavioral-therapy-2026].
+- **Weight loss medicines**: Coverage depends on your plan's drug list, as with any prescription [@healthcare-gov-prescription-medications].
+- **Programs sold online**: Before you pay, ask your plan whether that exact program and provider are covered.
+
+Ask your plan: "Do you cover obesity counseling for me, with which in-network providers, and for how many visits?" For why weight changes around menopause and what helps, see [menopause weight gain](/symptoms/weight-gain/).
 
 ## How do I check what my plan covers?
 

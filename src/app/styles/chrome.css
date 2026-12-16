@@ -87,7 +87,8 @@
   .site-more {
     display: none;
   }
-  @media (min-width: 900px) {
+  /* The full nav is about 1160px wide, so it only shows where it fits; below that, the menu button. */
+  @media (min-width: 1220px) {
     .site-nav {
       display: block;
     }
@@ -485,16 +486,17 @@
   margin-right: 0.25rem;
   font-size: 0.9rem;
 }
-@media (min-width: 900px) {
+@media (min-width: 1220px) {
   .nav-cta-compact {
     display: none;
   }
 }
-/* Keep nav labels on one line; the price chip only shows when there's room. */
+/* Keep nav labels on one line; the price chip and install label only show when there's room. */
 .site-nav-link {
   white-space: nowrap;
 }
-@media (max-width: 1279px) {
+@media (max-width: 1559px) {
+  .site-install-label,
   .nav-cta-price {
     display: none;
   }

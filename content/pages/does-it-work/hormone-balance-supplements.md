@@ -1,12 +1,12 @@
 ---
-title: 'Do "hormone balance" supplements work?'
-seo_title: "Hormone balance supplements: do they work for menopause?"
-meta_description: "Hormone balance supplements aren't recommended for hot flashes (Menopause Society 2023). What's inside them, what each ingredient showed, safety risks."
+title: 'Menopause supplement reviews: do "hormone balance" pills work?'
+seo_title: "Menopause supplement reviews: do hormone balance pills work?"
+meta_description: "Independent menopause supplement reviews: hormone balance pills aren't recommended for hot flashes. Amberen, Equelle, Relizen and more, graded on trials."
 cluster: does-it-work
 primary_keyword: hormone balance supplements
 slug: hormone-balance-supplements
 page_type: does_it_work
-secondary_keywords: [menopause supplements that balance hormones]
+secondary_keywords: [menopause supplements that balance hormones, menopause supplement reviews, menopause vitamins reviews, fda approved menopause supplements, hormone supplements for menopause]
 search_intent: commercial
 funnel_stage: sceptical
 symptom_tags: [hot-flashes]
@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-15"
+updated_at: "2026-12-16"
 change_log:
+  - { date: "2026-12-16", summary: "Added reviews of named supplements (Equelle, Amberen, Relizen, red clover, black cohosh) with grades, how far customer reviews can be trusted, and a direct answer on whether any menopause supplement is FDA approved", material: true }
   - { date: "2026-11-15", summary: "Expanded: ingredient-by-ingredient evidence table, safety and interactions, hormone testing, FDA rules, when to see a doctor and new FAQs", material: true }
   - { date: "2026-11-08", summary: "Sweep: verdict now shown from the grade registry, elinzanetant no longer listed as part of the 2023 guideline, US spelling", material: true }
   - { date: "2026-11-06", summary: "Published evidence verdict on multi-ingredient hormone balance supplements", material: true }
@@ -39,7 +40,7 @@ claims:
 safety_flags: [medication_interactions, urgent_symptoms]
 cta_profile: diw_pending
 hub: /does-it-work/
-sources: [nams-2023-nonhormone-therapy, gunter-menopause-manifesto, straw-10-2012, nams-2022-hormone-therapy, nccih-menopausal-symptoms-in-depth-2017, fda-dietary-supplements-qa-2026, nice-ng23-recommendations, nih-ods-black-cohosh-2020, hirata-dong-quai-trial-1997, thevi-epo-hot-flashes-metaanalysis-2024, gopal-ashwagandha-perimenopause-2021, ods-ashwagandha-hp-2025, lee-maca-menopause-systematic-review-2011]
+sources: [nams-2023-nonhormone-therapy, gunter-menopause-manifesto, straw-10-2012, nams-2022-hormone-therapy, nccih-menopausal-symptoms-in-depth-2017, fda-dietary-supplements-qa-2026, nice-ng23-recommendations, nih-ods-black-cohosh-2020, hirata-dong-quai-trial-1997, thevi-epo-hot-flashes-metaanalysis-2024, gopal-ashwagandha-perimenopause-2021, ods-ashwagandha-hp-2025, lee-maca-menopause-systematic-review-2011, aso-s-equol-hot-flash-trial-2012, radzinsky-amberen-pooled-trials-2019, acquarulo-pollen-extract-vms-metaanalysis-2024, lethaby-cochrane-phytoestrogens-2013, ftc-amberen-complaint-2015, ftc-amberen-settlement-2016]
 related: [/does-it-work/, /does-it-work/black-cohosh/, /does-it-work/soy-isoflavones/, /perimenopause/blood-tests/, /tools/does-it-work-checker/]
 banned_phrase_overrides:
   - phrase: balance your hormones
@@ -66,6 +67,37 @@ Ads for capsules, powders and gummies promise to "balance your hormones" during 
 No blend sold for "hormone balance" has good trial evidence behind it for menopause symptoms. The Menopause Society's 2023 review placed over-the-counter supplements and herbal remedies in its "not recommended" group for hot flashes and night sweats [@nams-2023-nonhormone-therapy]. An NIH review reached a similar view: plant estrogens, herbs and other supplements haven't been clearly shown to relieve menopause symptoms [@nccih-menopausal-symptoms-in-depth-2017].
 
 The trials in the table further down each tested one ingredient. We haven't found trials of the multi-ingredient blends themselves, so their mix of ingredients and amounts is untested as a whole.
+
+## Menopause supplement reviews: our verdict on each one
+
+We grade supplements on published trials, not star ratings, and nobody pays to be listed. None of these is recommended by The Menopause Society for hot flashes [@nams-2023-nonhormone-therapy].
+
+| Supplement | Our grade | What the trials show |
+|---|---|---|
+| [Equelle (S-equol)](/does-it-work/equelle/) | :grade{id="equelle-vms"} for hot flashes | One placebo-controlled trial found fewer hot flashes [@aso-s-equol-hot-flash-trial-2012] |
+| [Amberen](/does-it-work/amberen/) | :grade{id="amberen"} for menopause symptoms | Two 90-day trials found it beat a placebo, but the maker paid for both [@radzinsky-amberen-pooled-trials-2019] |
+| [Relizen (pollen extract)](/does-it-work/relizen/) | :grade{id="relizen-vms"} for hot flashes | Looked helpful only in studies with no control group [@acquarulo-pollen-extract-vms-metaanalysis-2024] |
+| [Red clover](/does-it-work/red-clover/) (Promensil) | :grade{id="red-clover"} | No better than placebo for hot flashes in a Cochrane review [@lethaby-cochrane-phytoestrogens-2013] |
+| [Black cohosh](/does-it-work/black-cohosh/) | :grade{id="black-cohosh-vms"} for hot flashes | High-quality trials found no difference from placebo [@nih-ods-black-cohosh-2020] |
+| "Hormone balance" blends | :grade{id="hormone-balance-supplements"} | We found no trials of the blends themselves |
+
+If you take a brand that isn't here, look up its main ingredients in the [ingredient table below](#whats-in-hormone-balance-supplements-and-what-did-studies-find). For everything we've graded, see [all supplement verdicts](/does-it-work/).
+
+## Can you trust menopause supplement reviews?
+
+Not as proof that a product works. Hot flashes often ease on a dummy pill too: in trials of plant-estrogen supplements, they fell by 1% to 59% in the placebo groups [@lethaby-cochrane-phytoestrogens-2013]. So a supplement can collect many honest five-star reviews and still do no better than a placebo.
+
+Some reviews have also been misleading. In 2015 the US Federal Trade Commission (FTC) alleged that Amberen's marketers hid their ties to people endorsing the product [@ftc-amberen-complaint-2015]. They settled the case in 2016 [@ftc-amberen-settlement-2016].
+
+Before you rely on a review, check:
+
+- **Was there a placebo?** "I felt better after a month" can't tell you whether the pill did it.
+- **Who paid?** Look for links to buy, sponsorship labels and company-funded studies.
+- **Was this exact product tested?** A trial of one ingredient doesn't show that a blend works.
+
+## Are any menopause supplements FDA approved?
+
+No. The FDA does not approve dietary supplements or their labels before they're sold [@fda-dietary-supplements-qa-2026]. That covers every supplement on this page, whatever its packaging suggests. FDA-approved treatments for hot flashes are prescription medicines: see [hormone therapy](/treatments/hormone-therapy/) and [non-hormonal treatments](/treatments/nonhormonal/).
 
 ## Why can't a supplement "balance" perimenopause hormones?
 

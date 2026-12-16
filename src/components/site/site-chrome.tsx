@@ -176,7 +176,7 @@ export function SiteHeader(_props: { hubs: Array<{ href: string; label: string }
               <polyline points="7 10 12 15 17 10" />
               <line x1="12" y1="15" x2="12" y2="3" />
             </svg>
-            <span className="hidden xl:inline">Download App</span>
+            <span className="site-install-label">Download App</span>
           </Link>
           <ThemeToggle className="site-nav-link site-theme flex items-center gap-1.5 text-sm" />
           <SearchLauncher label className="site-nav-link site-search" />

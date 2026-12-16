@@ -7699,3 +7699,48 @@
   funding_conflict: null
   verified: true
   notes: "Label 'Revised: 4/2025'; DailyMed page 'Updated April 28, 2026'. Patient Information wording read verbatim in the consumer view on 2026-12-11. The boxed warning shown predates the FDA's 2026 labeling changes for some products (fda-mht-labeling-changes-2026); describe it only as what this version shows."
+
+- id: healthcare-gov-preventive-care-adults-2026
+  title: "Preventive care benefits for adults"
+  authors: []
+  publisher: HealthCare.gov (Centers for Medicare & Medicaid Services)
+  year: 2026
+  type: patient_information
+  url: https://www.healthcare.gov/preventive-care-adults/
+  doi: null
+  accessed: 2026-12-16
+  population: US adults with Marketplace and many other health plans
+  key_finding: "All Marketplace health plans and many other plans must cover the listed preventive services without a copayment. The list includes 'Obesity screening and counseling' and 'Diet counseling for adults at higher risk for chronic disease'. 'Generally, these services are covered at no cost to you when provided by an in-network medical provider.' 'Coverage may vary. $0 cost isn't guaranteed in all cases.' No BMI threshold is given on the page."
+  funding_conflict: null
+  verified: true
+  notes: "Page read 2026-12-16; no last-updated date shown."
+
+- id: medicare-obesity-behavioral-therapy-2026
+  title: "Obesity behavioral therapy"
+  authors: []
+  publisher: Medicare.gov (Centers for Medicare & Medicaid Services)
+  year: 2026
+  type: patient_information
+  url: https://www.medicare.gov/coverage/obesity-behavioral-therapy
+  doi: null
+  accessed: 2026-12-16
+  population: People with Medicare Part B
+  key_finding: "Medicare Part B covers obesity screenings and behavioral counseling if eligible: body mass index (BMI) of 30 or more, with counseling from a primary care doctor or other primary care provider in a primary care setting. 'You pay nothing for this service if your primary provider accepts assignment.' Certain weight loss requirements must be met for Medicare to continue covering the counseling."
+  funding_conflict: null
+  verified: true
+  notes: "Page read 2026-12-16; no last-updated date shown."
+
+- id: uspstf-adult-obesity-interventions-2018
+  title: "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions"
+  authors: []
+  publisher: US Preventive Services Task Force
+  year: 2018
+  type: guideline
+  url: https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions
+  doi: null
+  accessed: 2026-12-16
+  population: US adults
+  key_finding: "Grade B (September 18, 2018): the USPSTF recommends that clinicians offer or refer adults with a body mass index (BMI) of 30 or higher to intensive, multicomponent behavioral interventions."
+  funding_conflict: null
+  verified: true
+  notes: "Page read 2026-12-16; it says the topic is being updated, so recheck."

@@ -17,8 +17,9 @@ review_due: null
 status: published
 author: editorial-team
 reviewer: null
-updated_at: "2026-11-11"
+updated_at: "2026-12-16"
 change_log:
+  - { date: "2026-12-16", summary: "Added that we sell one product of our own, a printable symptom journal", material: true }
   - { date: "2026-11-11", summary: "Search snippet and opening now say plainly what the site is, using only facts already on this page; no change to what the site promises or discloses", material: false }
   - { date: "2026-11-06", summary: "Initial about page publication", material: true }
   - { date: "2026-11-07", summary: "MenoVerdict is now free, with no ads or sponsors", material: true }
@@ -44,7 +45,7 @@ MenoVerdict is an independent website that explains perimenopause and menopause 
 
 1. **No login and no tracking.** Every article and tool works without an account, and the site runs no analytics, ads or tracking pixels. See our [privacy policy](/privacy/).
 2. **Your data stays on your device.** What you log in the tracker and tools is saved in your own browser and never sent to us.
-3. **Free and independent.** There are no ads and no sponsors, and nobody pays to be mentioned or graded. Grades come from the evidence alone. See [how MenoVerdict is funded](/about/how-we-make-money/).
+3. **Free and independent.** Every article and tool is free, with no ads and no sponsors, and nobody pays to be mentioned or graded. The only thing we sell is our own [printable symptom journal](/shop/menopause-symptom-journal/). Grades come from the evidence alone. See [how MenoVerdict is funded](/about/how-we-make-money/).
 4. **No faked medical review.** A page only says it was checked by a doctor when a named, verified clinician has checked that exact version. See our [review process](/evidence/medical-review/).
 
 ## We're looking for a clinical reviewer

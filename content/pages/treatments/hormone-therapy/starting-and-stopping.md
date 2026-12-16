@@ -102,7 +102,7 @@ The first few months are an adjustment period, and a review at 3 months is built
 - **Time to work**: Lower doses may take 6 to 8 weeks to give enough relief from symptoms [@nams-2022-hormone-therapy].
 - **Common side effects**: These include nausea, bloating, weight gain, fluid retention, breakthrough bleeding, headaches, breast tenderness, and mood swings (linked to the progestogen) [@nams-2022-hormone-therapy]. See [HRT side effects](/treatments/hormone-therapy/side-effects/) for more.
 - **Bleeding**: If you have a uterus, some bleeding is common during the first 6 months of whole-body HRT, or within 3 months of changing the dose or type. Get checked promptly for unscheduled bleeding beyond those times [@nice-ng23-recommendations].
-- **Your 3-month review**: NICE recommends checking how well it's working and how you're tolerating it at 3 months, then once a year, or sooner if there's a problem [@nice-ng23-recommendations].
+- **Your 3-month review**: NICE recommends checking how well it's working and how you're tolerating it at 3 months, then once a year, or sooner if there's a problem [@nice-ng23-recommendations]. See [what happens at an HRT review](/treatments/hormone-therapy/hrt-review/).
 - **If it isn't helping**: NICE recommends referral to someone with menopause expertise if treatment doesn't improve symptoms or side effects don't settle [@nice-ng23-recommendations].
 
 ## How long can you stay on HRT?

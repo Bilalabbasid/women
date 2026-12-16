@@ -133,7 +133,7 @@ In England, each prescription item usually costs £9.90, and an HRT prescription
 There are two schedules and several forms, and the choice affects bleeding and risks [@nice-ng23-recommendations; @nhs-types-of-hrt].
 
 - **Sequential (cyclical)**: Estrogen every day, plus a progestogen for the last 10 to 14 days of each cycle, with a bleed expected afterward. It is used while periods continue [@nhs-types-of-hrt].
-- **Continuous combined**: Estrogen and a progestogen every day, usually once you have gone 1 year without a period [@nhs-types-of-hrt].
+- **Continuous combined**: Estrogen and a progestogen every day, usually once you have gone 1 year without a period [@nhs-types-of-hrt]. See [when to change from sequential to continuous](/treatments/hormone-therapy/sequential-to-continuous/).
 - **Capsule**: The Prometrium label gives 200 mg at bedtime for 12 days of each 28-day cycle to protect the lining [@prometrium-prescribing-information]. The Menopause Society notes oral micronized progesterone must be dosed adequately for protection [@nams-2022-hormone-therapy].
 - **Patch**: Some patches combine estrogen and a progestogen [@nams-2022-hormone-therapy].
 - **Hormonal IUD (intrauterine system)**: NICE lists it as a way to give the progestogen, and the NHS says the Mirena coil may be suitable [@nice-ng23-recommendations; @nhs-types-of-hrt]. In the US this use is off-label, with limited trial data [@nams-2022-hormone-therapy].

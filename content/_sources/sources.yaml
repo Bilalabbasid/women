@@ -7744,3 +7744,78 @@
   funding_conflict: null
   verified: true
   notes: "Page read 2026-12-16; it says the topic is being updated, so recheck."
+
+- id: bms-unscheduled-bleeding-hrt-2026
+  title: "Management of unscheduled bleeding on hormone replacement therapy (HRT)"
+  authors: []
+  publisher: "British Menopause Society, with partner societies including the RCOG and RCGP"
+  year: 2026
+  type: guideline
+  url: https://thebms.org.uk/publications/bms-guidelines/management-of-unscheduled-bleeding-on-hormone-replacement-therapy-hrt/
+  doi: null
+  accessed: 2026-12-16
+  population: "Women with unscheduled bleeding on HRT (UK)"
+  key_finding: "Women over 45 taking a sequential preparation 'should be offered, after five years of use or by age 54 (whichever comes first), a change to continuous combined (ccHRT)'. Assessment starts with bleeding patterns, HRT preparations and individual risk factors for cancer; offer an examination. Without endometrial cancer risk factors, offer adjustments to the progestogen or HRT preparation for 6 months if unscheduled bleeding occurs within six months of starting or persists three months after a change. Offer urgent transvaginal ultrasound within 6 weeks if bleeding first presents more than six months after starting or three months after changing, or irrespective of interval if bleeding is prolonged or heavy or there are 2 minor risk factors. A 52 mg LNG-IUD reduces episodes of unscheduled bleeding compared with all other preparations."
+  funding_conflict: null
+  verified: true
+  notes: "Joint guideline summary page read in full 2026-12-16; the full guideline document is described as reviewed May 2026."
+
+- id: activella-prescribing-information
+  title: "ACTIVELLA (estradiol/norethindrone acetate) tablets prescribing information"
+  authors: []
+  publisher: "Amneal Pharmaceuticals (DailyMed, U.S. National Library of Medicine)"
+  year: 2023
+  type: regulator_label
+  url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d4b0c1dd-aae9-4ca2-958c-71dbe5d0fab0
+  doi: null
+  accessed: 2026-12-16
+  population: "Postmenopausal women with a uterus"
+  key_finding: "Indicated in a woman with a uterus for moderate to severe vasomotor symptoms, moderate to severe vulvar and vaginal atrophy symptoms, and prevention of postmenopausal osteoporosis. Tablets 1 mg/0.5 mg and 0.5 mg/0.1 mg, one daily. Patient Information: 'Take 1 tablet at the same time each day'; talk regularly with your provider (every 3 to 6 months) about dose and need for treatment. Most common adverse reactions (5% or more) include back pain, headache, nausea, diarrhea, insomnia, weight increase, breast pain and postmenopausal bleeding. Irregular bleeding or spotting occurred in the initial months; after 12 months on 1 mg/0.5 mg about 86% of women were amenorrheic. Contraindications: undiagnosed abnormal genital bleeding; breast cancer or history; estrogen-dependent neoplasia; active or past DVT, PE or arterial thromboembolic disease; hypersensitivity; hepatic impairment; thrombophilic disorders. Boxed warning: cardiovascular disorders, probable dementia, breast cancer and endometrial cancer."
+  funding_conflict: null
+  verified: true
+  notes: "Revised 11/2023. Consumer view read 2026-12-16. Boxed warning predates the FDA 2025-26 labeling changes."
+
+- id: combipatch-prescribing-information
+  title: "CombiPatch (estradiol/norethindrone acetate transdermal system) prescribing information"
+  authors: []
+  publisher: "Noven Therapeutics, LLC (DailyMed, U.S. National Library of Medicine)"
+  year: 2026
+  type: regulator_label
+  url: https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=83198ef1-11c4-11e4-9191-0800200c9a66
+  doi: null
+  accessed: 2026-12-16
+  population: "Postmenopausal women with a uterus"
+  key_finding: "Delivers estradiol/norethindrone acetate 0.05/0.14 mg or 0.05/0.25 mg per day. Indicated in a woman with a uterus for moderate to severe vasomotor symptoms, vulvar and vaginal atrophy symptoms, and hypoestrogenism. Patient Information: change 2 times each week or every 3 to 4 days; apply to clean, dry lower abdomen, a different area each time, not the same site for at least 1 week; do not apply to or near breasts; avoid prolonged sun; store refrigerated and allow to reach room temperature; if it falls off reapply or use a new patch on another area; if you forget, apply a new one as soon as possible; stopping or forgetting may cause spotting, bleeding and return of symptoms; talk with your provider every 3 to 6 months. Table 9 (vasomotor symptom studies; 0.05/0.14 n=113, 0.05/0.25 n=112, placebo n=107): breast pain 25%, 31%, 7%; dysmenorrhea 20%, 21%, 5%; headache 18%, 20%, 20%; nausea 11%, 8%, 7%. Boxed warning: cardiovascular disorders, breast cancer, endometrial cancer and probable dementia."
+  funding_conflict: null
+  verified: true
+  notes: "DailyMed version published November 17, 2026. Consumer view read 2026-12-16."
+
+- id: medlineplus-estrogen-progestin-hrt-2026
+  title: "Estrogen and Progestin (Hormone Replacement Therapy)"
+  authors: []
+  publisher: "MedlinePlus, U.S. National Library of Medicine"
+  year: 2026
+  type: patient_information
+  url: https://medlineplus.gov/druginfo/meds/a601041.html
+  doi: null
+  accessed: 2026-12-16
+  population: "People taking estrogen and progestin hormone therapy"
+  key_finding: "Lists Activella and Mimvey as brand names of combination products containing estradiol and norethindrone. Amabelz does not appear on the page."
+  funding_conflict: null
+  verified: true
+  notes: "Last revised 05/15/2026; page read 2026-12-16."
+
+- id: openfda-ndc-estradiol-norethindrone-2026
+  title: "National Drug Code directory data (openFDA): Mimvey, CombiPatch and Amabelz"
+  authors: []
+  publisher: "U.S. Food and Drug Administration"
+  year: 2026
+  type: regulator_statement
+  url: https://open.fda.gov/apis/drug/ndc/
+  doi: null
+  accessed: 2026-12-16
+  population: "Drug products listed with the FDA"
+  key_finding: "Brand-name searches on 2026-12-16: Mimvey (Teva) listed as estradiol 1 mg and norethindrone acetate 0.5 mg, tablet, film coated; CombiPatch (Noven) listed at 0.05/0.14 and 0.05/0.25 mg per day; a search for Amabelz returned no matches in the NDC data or the drug label data."
+  funding_conflict: null
+  verified: true
+  notes: "Queried api.fda.gov/drug/ndc.json and api.fda.gov/drug/label.json by brand name. No match means not found in this data, not proof the product is discontinued."

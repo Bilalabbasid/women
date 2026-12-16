@@ -117,6 +117,7 @@ The leaflet in your pack may differ from what you read online, so ask your pharm
 ## What are the alternatives to Prempro?
 
 - **A separate estrogen and progestogen**: For example, an estrogen patch or gel with micronized progesterone. See [progesterone in HRT](/treatments/hormone-therapy/progesterone/).
+- **A different combination**: [Activella, Mimvey or CombiPatch](/treatments/hormone-therapy/estradiol-norethindrone/) pair estradiol with norethindrone.
 - **Skin estrogen instead of a pill**: UK guidance says patches and gels don't raise the risk of blood clots, while pills do [@emc-evorel-pil-2025; @nice-ng23-recommendations]. See [HRT patch vs pill](/treatments/hormone-therapy/patch-vs-pill/).
 - **Non-hormonal treatments**: For hot flashes if you can't or don't want to take hormones. See [non-hormonal treatments](/treatments/nonhormonal/).
 - **Supplements**: Many are sold for menopause; see what the evidence says for each in [Does it work?](/does-it-work/).

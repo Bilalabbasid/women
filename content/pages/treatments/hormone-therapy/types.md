@@ -87,7 +87,7 @@ HRT medications are estrogens, progestogens, or products that combine them, and 
 | **Synthetic conjugated estrogens, esterified estrogens, estropipate** | Estrogen [@fda-menopause-medicines-help-you] | Pill; estropipate also as a vaginal cream [@fda-menopause-medicines-help-you] | Cenestin, Enjuvia, Menest, Ogen [@fda-menopause-medicines-help-you] |
 | **Micronized progesterone** | Progestogen [@fda-menopause-medicines-help-you] | Capsule taken by mouth [@fda-menopause-medicines-help-you; @prometrium-prescribing-information] | Prometrium [@fda-menopause-medicines-help-you] |
 | **Medroxyprogesterone acetate** | Progestogen (progestin) [@fda-menopause-medicines-help-you] | Pill [@fda-menopause-medicines-help-you] | Provera [@fda-menopause-medicines-help-you] |
-| **Estradiol + norethindrone acetate** | Combined [@fda-menopause-medicines-help-you] | Pill, skin patch [@fda-menopause-medicines-help-you] | Activella, CombiPatch [@fda-menopause-medicines-help-you] |
+| **Estradiol + norethindrone acetate** | Combined [@fda-menopause-medicines-help-you] | Pill, skin patch [@fda-menopause-medicines-help-you] | [Activella, CombiPatch](/treatments/hormone-therapy/estradiol-norethindrone/) [@fda-menopause-medicines-help-you] |
 | **Estradiol + levonorgestrel** | Combined [@fda-menopause-medicines-help-you] | Skin patch [@fda-menopause-medicines-help-you] | Climara Pro [@fda-menopause-medicines-help-you] |
 | **Conjugated estrogens + medroxyprogesterone acetate** | Combined [@fda-menopause-medicines-help-you] | Pill [@fda-menopause-medicines-help-you] | [Prempro](/treatments/hormone-therapy/prempro/) [@fda-menopause-medicines-help-you] |
 | **Estradiol + drospirenone, ethinyl estradiol + norethindrone acetate, estradiol + norgestimate** | Combined [@fda-menopause-medicines-help-you] | Pill [@fda-menopause-medicines-help-you] | Angeliq, Femhrt, Prefest [@fda-menopause-medicines-help-you] |
@@ -120,7 +120,7 @@ For breast cancer, NICE says estrogen-only HRT causes very little or no increase
 If you take combined HRT, the next choice is how the progestogen is given. NICE advises discussing both options, because their risks differ [@nice-ng23-recommendations].
 
 - **Sequential (cyclical) combined HRT**: Estrogen every day, plus a progestogen for the last 10 to 14 days of each cycle. A bleed is expected at the end of each progestogen course. It is used if you are still having regular periods [@nhs-types-of-hrt].
-- **Continuous combined HRT**: Estrogen and a progestogen every day, with no break. It is usually recommended after menopause, once you have gone 1 year without a period [@nhs-types-of-hrt].
+- **Continuous combined HRT**: Estrogen and a progestogen every day, with no break. It is usually recommended after menopause, once you have gone 1 year without a period [@nhs-types-of-hrt]. See [when to switch from sequential to continuous HRT](/treatments/hormone-therapy/sequential-to-continuous/).
 
 NICE states breast cancer risk with sequential combined HRT is lower than with continuous combined HRT, but higher than with no HRT [@nice-ng23-recommendations]. For the uterine lining it runs the other way: endometrial cancer risk falls with continuous combined HRT and may rise slightly with sequential combined HRT [@nice-ng23-recommendations].
 
